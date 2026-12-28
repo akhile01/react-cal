@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-cal/static/css/main.de6a018f.css",
+    "main.js": "/react-cal/static/js/main.82047c50.js",
+    "static/js/453.f029374b.chunk.js": "/react-cal/static/js/453.f029374b.chunk.js",
+    "index.html": "/react-cal/index.html",
+    "main.de6a018f.css.map": "/react-cal/static/css/main.de6a018f.css.map",
+    "main.82047c50.js.map": "/react-cal/static/js/main.82047c50.js.map",
+    "453.f029374b.chunk.js.map": "/react-cal/static/js/453.f029374b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de6a018f.css",
+    "static/js/main.82047c50.js"
+  ]
+}
