@@ -1,38 +1,112 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.calculator-container {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+.calculator-card {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 390px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.calculator-card h1 {
+  font-size: 25px;
+  color: #333;
+  margin: 5px 0 10px;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.display {
+  background: #f1f5ff;
+  color: #333;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: right;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  min-height: 85px;
+  overflow-wrap: anywhere;
+}
+
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.calculator-buttons button {
+  min-width: 0;
+  height: 65px;
+  border: none;
+  border-radius: 15px;
+  font-size: 23px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.calculator-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.number {
+  background: #e9edf5;
+  color: #333;
+}
+
+.operator {
+  background: #667eea;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.special {
+  background: #cbd5e1;
+  color: #333;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.equal {
+  background: #ff4d6d;
+  color: white;
+}
+
+@media (max-width: 400px) {
+  .calculator-card {
+    padding: 20px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .calculator-buttons {
+    gap: 8px;
+  }
+
+  .calculator-buttons button {
+    height: 58px;
+    font-size: 20px;
+  }
+
+  .display {
+    font-size: 32px;
   }
 }
